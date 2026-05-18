@@ -1,0 +1,13 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    uses: DaveHaus/lg-ci-shared/.github/workflows/go-ci.yml@main
+    with:
+      service-name: sales
